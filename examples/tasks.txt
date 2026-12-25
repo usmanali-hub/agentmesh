@@ -1,0 +1,9 @@
+# Example agentmesh tasks, one per line. Run one with:
+#   python3 -m agentmesh run "<task>"
+# Steps may be written out of dependency order; the planner reorders them.
+calc: $3 + 10; lookup: capital of France; calc: (12 + 7) * 3; text: word_count of 'the quick brown fox'
+calc: 6 * 7; calc: $1 + 8
+lookup: atomic_number of iron; calc: $1 * 2; text: vowel_count of 'agents that check their own work'
+text: longest_word_length of 'small tools composed well'; calc: $1 + $1
+lookup: capital of Atlantis; calc: 2 + 2
+calc: $2 + 1; calc: $1 + 1

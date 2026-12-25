@@ -1,0 +1,98 @@
+{
+  "report": {
+    "tasks": 300,
+    "valid_tasks": 279,
+    "invalid_tasks": 21,
+    "fault_rate": 0.15,
+    "seed": 42,
+    "systems": {
+      "mesh": {
+        "label": "mesh (planner+worker+checker+retry)",
+        "successes": 298,
+        "success_rate": 0.9933333333333333,
+        "valid_successes": 277,
+        "valid_success_rate": 0.992831541218638,
+        "mean_executions": 3.76,
+        "mean_retries": 0.5233333333333333,
+        "mean_replans": 0.07,
+        "faults_injected": 159,
+        "faults_caught": 159,
+        "checker_catch_rate": 1.0,
+        "checker_rejections": 159,
+        "mean_tokens_est": 125.25333333333333,
+        "mean_latency_ms": 1.3771571533326703,
+        "statuses": {
+          "checker_exhausted": 2,
+          "ok": 277,
+          "plan_error": 21
+        }
+      },
+      "planner": {
+        "label": "planner+worker (no checker)",
+        "successes": 189,
+        "success_rate": 0.63,
+        "valid_successes": 168,
+        "valid_success_rate": 0.6021505376344086,
+        "mean_executions": 3.243333333333333,
+        "mean_retries": 0.0,
+        "mean_replans": 0.0,
+        "faults_injected": 134,
+        "faults_caught": 0,
+        "checker_catch_rate": 0.0,
+        "checker_rejections": 0,
+        "mean_tokens_est": 65.84666666666666,
+        "mean_latency_ms": 0.6025731933330766,
+        "statuses": {
+          "ok": 279,
+          "plan_error": 21
+        }
+      },
+      "single": {
+        "label": "single worker (baseline)",
+        "successes": 132,
+        "success_rate": 0.44,
+        "valid_successes": 132,
+        "valid_success_rate": 0.4731182795698925,
+        "mean_executions": 2.9033333333333333,
+        "mean_retries": 0.0,
+        "mean_replans": 0.0,
+        "faults_injected": 115,
+        "faults_caught": 0,
+        "checker_catch_rate": 0.0,
+        "checker_rejections": 0,
+        "mean_tokens_est": 62.663333333333334,
+        "mean_latency_ms": 0.3755298099993828,
+        "statuses": {
+          "ok": 222,
+          "step_error": 78
+        }
+      }
+    }
+  },
+  "fault_sweep": [
+    {
+      "fault_rate": 0.0,
+      "mesh": 1.0,
+      "planner": 1.0,
+      "single": 0.7956989247311828
+    },
+    {
+      "fault_rate": 0.1,
+      "mesh": 1.0,
+      "planner": 0.7240143369175627,
+      "single": 0.5627240143369175
+    },
+    {
+      "fault_rate": 0.2,
+      "mesh": 0.992831541218638,
+      "planner": 0.4767025089605735,
+      "single": 0.3763440860215054
+    },
+    {
+      "fault_rate": 0.3,
+      "mesh": 0.9605734767025089,
+      "planner": 0.3154121863799283,
+      "single": 0.25806451612903225
+    }
+  ]
+}

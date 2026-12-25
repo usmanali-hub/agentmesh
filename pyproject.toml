@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentmesh"
+version = "0.1.0"
+description = "Planner, worker, checker agents in one loop: planning, independent verification, retry and replan under budgets, measured against no-checker baselines with simulated fault injection."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+agentmesh = "agentmesh.cli:main"
+
+[tool.setuptools]
+packages = ["agentmesh"]
